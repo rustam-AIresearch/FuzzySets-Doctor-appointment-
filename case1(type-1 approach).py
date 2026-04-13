@@ -12,6 +12,7 @@ temperature = ctrl.Antecedent(np.arange(30, 45, 0.1), 'temperature')
 age = ctrl.Antecedent(np.arange(0, 130, 0.1), 'age')
 urgency = ctrl.Consequent(np.arange(0, 101, 0.1), 'urgency')
 
+print ("Fuzzy sets for headache:", headache.terms)
 headache['low'] = fuzz.gbellmf(headache.universe, 2, 2, 0) 
 headache['moderate'] = fuzz.gaussmf(headache.universe, 5, 1) 
 headache['severe'] = fuzz.gbellmf(headache.universe, 2, 2, 10)  
